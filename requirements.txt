@@ -1,0 +1,67 @@
+
+# ==========================================
+# HighRespect 2.0
+# Python dependencies
+# Windows 11 / Linux
+# ==========================================
+
+# --- GUI ---
+PyQt6>=6.7
+pyqtgraph>=0.13.7
+
+# --- Atomic structures ---
+ase>=3.23
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+
+# --- 3D visualisation ---
+pyvista>=0.44
+pyvistaqt>=0.11
+
+# --- Plotting ---
+matplotlib>=3.9
+seaborn>=0.13
+
+# --- File formats and data management ---
+PyYAML>=6.0
+h5py>=3.11
+pymatgen>=2024.5
+
+# --- Remote cluster communication ---
+paramiko>=3.4
+scp>=0.15
+
+# --- Project and configuration management ---
+platformdirs>=4.2
+
+# --- Logging and progress ---
+loguru>=0.7
+tqdm>=4.66
+
+# --- Testing ---
+pytest>=8.0
+
+
+## --- Optional MACE machine-learning potential ---
+## Install separately using the official MACE/PyTorch instructions for your
+## hardware (CPU/CUDA): pip install mace-torch
+## Do not uncomment blindly: PyTorch wheels depend on CUDA/driver compatibility.
+# mace-torch
+
+## --- Advanced structural analysis ---
+#spglib
+#MDAnalysis
+
+## --- Additional visualisation ---
+#nglview
+
+## --- Interactive scientific notebooks ---
+#jupyterlab
+#ipykernel
+
+## --- Application packaging ---
+##pyinstaller
+
+
+
